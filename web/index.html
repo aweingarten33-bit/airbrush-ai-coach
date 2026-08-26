@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbrush AI Coach — Phase 1 test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Canvas → Target Image</h1>
+    <p class="subtitle">
+      Photo your in-progress canvas, optionally add a style reference, and see what it could become.
+    </p>
+
+    <form id="generate-form">
+      <div class="field">
+        <label for="canvasPhoto">Canvas photo</label>
+        <input type="file" id="canvasPhoto" name="canvasPhoto" accept="image/*" capture="environment" required />
+        <img id="canvasPreview" class="preview" hidden alt="canvas preview" />
+      </div>
+
+      <div class="field">
+        <label for="styleReference">Style reference (optional)</label>
+        <input type="file" id="styleReference" name="styleReference" accept="image/*" />
+        <img id="stylePreview" class="preview" hidden alt="style reference preview" />
+      </div>
+
+      <div class="field">
+        <label for="prompt">Describe the direction (optional)</label>
+        <input type="text" id="prompt" name="prompt" placeholder="e.g. a bird emerging from the clouds" />
+        <p class="hint">Always sent with: "abstract, graffiti style, high contrast, spray paint texture, emerging figure"</p>
+      </div>
+
+      <div class="field slider-field">
+        <label for="controlnetScale">
+          ControlNet scale (structure fidelity): <span id="controlnetScaleValue">0.75</span>
+        </label>
+        <input type="range" id="controlnetScale" name="controlnetScale" min="0" max="1" step="0.05" value="0.75" />
+        <p class="hint">Higher = follows your canvas marks more rigidly. Lower = ignores them more.</p>
+      </div>
+
+      <div class="field slider-field">
+        <label for="ipAdapterScale">
+          IP-Adapter scale (style strength): <span id="ipAdapterScaleValue">0.6</span>
+        </label>
+        <input type="range" id="ipAdapterScale" name="ipAdapterScale" min="0" max="1" step="0.05" value="0.6" />
+        <p class="hint">Higher = looks more like the reference. Lower = reference has little effect. Only used if a style reference is uploaded.</p>
+      </div>
+
+      <div class="field">
+        <label for="numOutputs">Number of results</label>
+        <select id="numOutputs" name="numOutputs">
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+        </select>
+      </div>
+
+      <button type="submit" id="generateButton">Generate</button>
+    </form>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="controlImageSection" hidden>
+      <h2>Edge map fed to ControlNet</h2>
+      <img id="controlImagePreview" class="control-preview" alt="edge map used for generation" />
+    </section>
+
+    <section id="resultsSection" hidden>
+      <h2>Results</h2>
+      <div id="results" class="results-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
