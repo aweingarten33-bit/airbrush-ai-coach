@@ -1,0 +1,14 @@
+{
+  "name": "airbrush-ai-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canvas photo + style reference -> Replicate ControlNet+IP-Adapter -> generated target images. Static web client + Vercel serverless functions.",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "multer": "^2.0.0",
+    "replicate": "^0.34.1",
+    "sharp": "^0.35.4"
+  }
+}
