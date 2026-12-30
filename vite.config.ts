@@ -15,7 +15,7 @@ const SECURITY = {
   "permissions-policy": "microphone=(self), camera=(), geolocation=()",
 };
 
-// Builds an ordinary Node server into .output, which runs on any host: node .output/server/index.mjs
+// Use Vercel's Build Output API on Vercel and a portable Node server elsewhere.
 export default defineConfig(({ command }) => ({
   resolve: { dedupe: ["react", "react-dom", "@tanstack/react-router", "@tanstack/react-start"] },
   plugins: [
@@ -26,7 +26,7 @@ export default defineConfig(({ command }) => ({
     ...(command === "build"
       ? [
           nitro({
-            preset: "node-server",
+            preset: process.env.VERCEL ? "vercel" : "node-server",
             compressPublicAssets: true,
             routeRules: { "/**": { headers: SECURITY } },
           }),
