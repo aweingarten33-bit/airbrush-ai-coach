@@ -1,0 +1,132 @@
+{
+  "notice": {
+    "file": "/voice/notice-f663bf46.mp3",
+    "starts": [0.0],
+    "seconds": 9.7,
+    "words": "f663bf46"
+  },
+  "guide:talc-and-mesothelioma": {
+    "file": "/voice/guide-talc-and-mesothelioma-f1530016.mp3",
+    "starts": [
+      0.0, 5.44, 16.77, 19.74, 31.31, 34.64, 42.83, 47.57, 58.27, 63.81, 80.1, 82.4, 96.25
+    ],
+    "seconds": 100.2,
+    "words": "f1530016"
+  },
+  "guide:the-evidence": {
+    "file": "/voice/guide-the-evidence-4d4bf8ee.mp3",
+    "starts": [0.0, 6.05, 18.23, 20.21, 43.08, 44.91, 66.82, 68.15, 83.2, 86.77, 106.0],
+    "seconds": 109.8,
+    "words": "4d4bf8ee"
+  },
+  "guide:symptoms-and-diagnosis": {
+    "file": "/voice/guide-symptoms-and-diagnosis-d9b0acc9.mp3",
+    "starts": [
+      0.0, 5.28, 14.51, 15.74, 38.46, 40.95, 55.38, 56.97, 77.34, 79.46, 82.14, 95.64, 98.81, 105.08
+    ],
+    "seconds": 114.8,
+    "words": "d9b0acc9"
+  },
+  "guide:pleural-mesothelioma": {
+    "file": "/voice/guide-pleural-mesothelioma-716bc127.mp3",
+    "starts": [0.0, 5.92, 15.77, 17.9, 25.27, 27.38, 42.06, 44.83, 55.57, 59.43],
+    "seconds": 68.7,
+    "words": "716bc127"
+  },
+  "guide:peritoneal-mesothelioma": {
+    "file": "/voice/guide-peritoneal-mesothelioma-ea2cca0d.mp3",
+    "starts": [0.0, 5.22, 14.86, 17.69, 29.88, 31.78, 36.37, 39.65, 52.18],
+    "seconds": 59.5,
+    "words": "ea2cca0d"
+  },
+  "guide:treatment": {
+    "file": "/voice/guide-treatment-bd1b47e8.mp3",
+    "starts": [
+      0.0, 6.55, 21.82, 23.64, 40.09, 41.98, 68.6, 71.2, 86.25, 88.26, 98.75, 102.52, 114.91
+    ],
+    "seconds": 116.6,
+    "words": "bd1b47e8"
+  },
+  "guide:legal-rights": {
+    "file": "/voice/guide-legal-rights-52b704de.mp3",
+    "starts": [0.0, 9.01, 12.88, 14.75, 23.2, 25.87, 49.85, 51.2, 64.66, 66.89, 76.21, 79.58],
+    "seconds": 94.8,
+    "words": "52b704de"
+  },
+  "guide:lawsuits": {
+    "file": "/voice/guide-lawsuits-4a919d42.mp3",
+    "starts": [
+      0.0, 5.54, 14.64, 18.26, 43.63, 47.27, 51.31, 53.3, 69.45, 71.54, 81.54, 85.17, 97.29, 99.46
+    ],
+    "seconds": 107.3,
+    "words": "4a919d42"
+  },
+  "guide:family-support": {
+    "file": "/voice/guide-family-support-199393c4.mp3",
+    "starts": [0.0, 7.81, 15.61, 17.17, 31.22, 33.76, 43.69, 46.6, 56.77, 59.22, 73.76],
+    "seconds": 77.1,
+    "words": "199393c4"
+  },
+  "guide:free-resources": {
+    "file": "/voice/guide-free-resources-31f6696e.mp3",
+    "starts": [0.0, 4.73, 22.12, 24.98, 40.27, 43.06, 47.45, 50.2],
+    "seconds": 62.9,
+    "words": "31f6696e"
+  },
+  "guide:never-worked-with-asbestos": {
+    "file": "/voice/guide-never-worked-with-asbestos-8e68d387.mp3",
+    "starts": [
+      0.0, 6.09, 11.07, 13.06, 21.81, 23.36, 36.27, 38.13, 49.01, 51.22, 70.71, 72.11, 78.36, 80.94,
+      88.67
+    ],
+    "seconds": 92.7,
+    "words": "8e68d387"
+  },
+  "record:": {
+    "file": "/voice/record-8eebf97a.mp3",
+    "starts": [
+      0.0, 13.76, 20.53, 22.28, 37.95, 42.1, 57.72, 59.75, 71.66, 73.87, 86.17, 88.94, 105.82,
+      110.65
+    ],
+    "seconds": 116.6,
+    "words": "8eebf97a"
+  },
+  "companies:": {
+    "file": "/voice/companies-983a66f2.mp3",
+    "starts": [
+      0.0, 5.64, 10.31, 12.21, 23.3, 24.97, 41.69, 43.97, 61.97, 64.29, 73.77, 76.31, 81.39
+    ],
+    "seconds": 85.9,
+    "words": "983a66f2"
+  },
+  "about:": {
+    "file": "/voice/about-68643db3.mp3",
+    "starts": [0.0, 4.4, 15.17, 17.78, 22.96, 24.14, 34.43, 36.88],
+    "seconds": 51.1,
+    "words": "68643db3"
+  },
+  "episode:talc-asbestos-link": {
+    "file": "/voice/episode-talc-asbestos-link-5fde675c.mp3",
+    "starts": [0.0, 11.84, 27.45, 42.2, 55.74],
+    "seconds": 64.9,
+    "words": "5fde675c"
+  },
+  "episode:ovarian-vs-meso": {
+    "file": "/voice/episode-ovarian-vs-meso-2de3fb56.mp3",
+    "starts": [0.0, 12.2, 22.86, 34.34, 41.55],
+    "seconds": 54.1,
+    "words": "2de3fb56"
+  },
+  "episode:pleural-vs-peritoneal": {
+    "file": "/voice/episode-pleural-vs-peritoneal-6ab61d54.mp3",
+    "starts": [0.0, 9.99, 25.7, 36.19],
+    "seconds": 55.4,
+    "words": "6ab61d54"
+  },
+  "episode:building-exposure-timeline": {
+    "file": "/voice/episode-building-exposure-timeline-afc6c187.mp3",
+    "starts": [0.0, 15.48, 27.56, 42.59],
+    "seconds": 47.3,
+    "words": "afc6c187"
+  }
+}
